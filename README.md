@@ -1,4 +1,4 @@
-[3:24 pm, 23/07/2026] Achala GCE: # 📄 LLM RAG
+📄 LLM RAG
 
 A Retrieval-Augmented Generation (RAG) application that allows users to upload PDF files and ask questions using Google Gemini and LangChain.
 
